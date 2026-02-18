@@ -1,0 +1,14 @@
+# Streamlit dashboard
+streamlit>=1.28.0
+
+# Data handling
+pandas>=2.0.0
+
+# Plotting & charts
+plotly>=5.18.0
+altair>=5.0.0
+
+# Optional: extra viz & utilities
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+# pyarrow>=14.0.0  # faster CSV/Excel with pandas
